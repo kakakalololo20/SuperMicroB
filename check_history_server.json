@@ -1,12 +1,5 @@
 [
   {
-    "checked_at": "2026-11-21T21:02:07+00:00",
-    "channel": "server",
-    "result": "success",
-    "products": 8,
-    "first_population": false
-  },
-  {
     "checked_at": "2026-11-21T22:02:13+00:00",
     "channel": "server",
     "result": "success",
@@ -3494,6 +3487,13 @@
   },
   {
     "checked_at": "2026-12-18T23:01:52+00:00",
+    "channel": "server",
+    "result": "success",
+    "products": 8,
+    "first_population": false
+  },
+  {
+    "checked_at": "2026-12-19T00:01:43+00:00",
     "channel": "server",
     "result": "success",
     "products": 8,
